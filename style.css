@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: 0;
+}
+
+body {
+  font-family: "roboto";
+  background-color: #f8f8f8;
+}
+
+
+header {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  left: 0;
+  padding: 0 16px;
+  gap: 16px;
+  justify-content: space-between;
+  z-index: 1;
+  position: sticky;
+  top: 0;
+}
+
+.header-rigth, .header-left{
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.menu-button {
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+}
+
+.youtube-icon{
+  width: auto;
+}
+
+.search-box {
+  display: flex;
+  height: 30px;
+}
+
+.search-input{
+  width: 400px;
+  padding: 0 16px;
+  border: #ccc 1px solid;
+  border-right: none;
+}
+
+.search-button {
+  width: 57px;
+  background: #f8f8f8;
+  border: #ccc 1px solid;
+  cursor: pointer;
+}
+
+.search-button img {
+  width: 20px;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.avatar img{
+  width: 30px;
+  cursor: pointer;
+}
+
+.main-container {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1700px;
+  margin-top: 28px;
+  gap: 25px;
+}
+
+.main-content {
+  flex: 1;
+  max-width: 950px;
+}
+
+.videoplayer{
+  width: 100%;
+}
+
+.videoplayer img {
+  border-radius: 15px;
+}
+
+.video-info h1 {
+  font-size: 20px;
+  margin: 16px 0;
+}
+
+.video-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.channel-info {
+  gap: 15px;
+}
+
+.channel-details {
+  display: flex;
+  flex-direction: column;
+}
+
+span {
+  font-weight: bold;
+}
+
+.subscribe {
+  background-color: #CC0000;
+  color: white;
+  font-weight: bold;
+  padding: 12px 36px;
+  border: none;
+  border-radius: 3px;
+}
+
+.actions-button{
+  display: flex;
+  gap: 42px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  gap: 8px;
+}
+
+.like-btn {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  gap: 8px;
+}
+
+.video-view {
+  margin-bottom: 16px;
+}
+
+.description {
+  color: #515151;
+}
+
+.slidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.video-item {
+  display: flex;
+  gap: 16px;
+}
+
+
+
+
+
+
+
