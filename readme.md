@@ -31,3 +31,6 @@ Além de replicar o design, a proposta também é incentivar a **criatividade**:
 
 ---
 
+<img width="2069" height="821" alt="image" src="https://github.com/user-attachments/assets/9b11e83a-3df6-49c7-bcfd-56b0f82b8723" />
+
+
